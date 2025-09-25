@@ -1,0 +1,117 @@
+body{
+    background-color: lemonchiffon;
+}
+.nav{
+    border: 1px double rosybrown;
+    margin: auto;
+    padding: 10px;
+     box-shadow: 10px;
+     background-color: cyan;
+    /* background: linear-gradient(to right blue 0% sky rgb(118, 183, 229, 100%); */
+}
+.header h2{
+    margin-left: 20px;
+    margin-top: 20px;
+    color: darkblue;
+}
+.header a{
+    float: right;
+    margin-top: -30px;
+    margin-right: 430px;
+    font-size: larger;
+}
+.header button{
+    float: right;
+    margin-top: -30px;
+    margin-right: 250px;
+    font-size: larger;
+}
+.header select{
+    float: right;
+    margin-right: 20px;
+    margin-top: -30px;
+    margin-right: 100px;
+    font-size: larger;
+}
+.content h1{
+    margin-top: -700px;
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    /* text-shadow: 0cqw; */
+    color: darksalmon;
+}
+.top{
+    /* font-size: 50px; */
+    display: flex;
+    flex-direction: row;
+    gap: 14%;
+    cursor: pointer;
+}
+.top b{
+    position:sticky;
+}
+.img{
+    background-image: url("https://as1.ftcdn.net/jpg/01/56/20/66/1000_F_156206665_FZgDvcsMBxrC1J9FIrpH5hORzcclzh54.jpg");
+    background-size:cover;
+}
+.form{
+    color: chartreuse;
+    font-size: 18px;
+    margin-top: 300px;
+    display: flex;
+    flex-direction: row;
+    /* align-items: center;
+    justify-content: center; */
+    gap: 2%;
+}
+.offer{
+    color: chocolate;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 280px;
+    text-align: center;
+}
+.offer b{
+    font-size: 40px;
+}
+ .hotels p{
+    color: fuchsia;
+    display: flex;
+    flex-direction: row;
+font-size: 40px;
+    gap: 215%;
+} 
+.R p{
+    color: rebeccapurple;
+    font-size: 40px;
+    display: flex;
+    flex-direction: row;
+    
+}
+.v p{
+    color: plum;
+    font-size: 40px;
+    display: flex;
+    flex-direction: row;
+}
+.greet{
+    color: indianred;
+    font-size: 30px;
+    font-style: oblique;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.footer{
+    box-shadow: firebrick;
+    font-size: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.h img:hover{
+    scale: 1.5;
+}
+.r img:hover{
+    scale: 1.5;
+}
+.v img:hover{
+    scale: 1.5;
+}
